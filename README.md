@@ -1,11 +1,12 @@
-<a href="https://echooneapp.vercel.app"><picture><source media="(max-width: 600px)" srcset="./docs/media/readme/hero-sm.webp"><img src="./docs/media/readme/hero.webp" alt="Talk to your Mac. It talks back. A MacBook on a stone desk in a high-rise. Echo One's notch says: I've made the draft to Rob and opened it in TextEdit. It's saved on your desktop. TextEdit shows the draft and the new file sits on the desktop."></picture></a>
+<a href="https://echooneapp.com"><picture><source media="(max-width: 600px)" srcset="./docs/media/readme/hero-sm.webp"><img src="./docs/media/readme/hero.webp" alt="Talk to your Mac. It talks back. A MacBook on a stone desk in a high-rise. Echo One's notch says: I've made the draft to Rob and opened it in TextEdit. It's saved on your desktop. TextEdit shows the draft and the new file sits on the desktop."></picture></a>
 
 <div align="center">
 
 <br>
 
 **Echo One** is free, on-device dictation for Mac. Hold a key, talk, it types.<br>
-Plus a voice for the Claude Code or Codex you already have.
+Plus a voice for the Claude Code or Codex you already have,<br>
+and 33 voice commands that need no AI plan at all.
 
 <br>
 
@@ -60,6 +61,9 @@ Slack, Notion, Mail, Terminal: wherever the cursor is. 25 languages with the def
 </picture>
 
 <img src="./docs/media/echo-actions.gif" alt="Someone says &quot;dark mode&quot;. The notch shows the Echo Action, says &quot;Dark mode is on.&quot;, and the Mac switches to dark mode.">
+
+> [!TIP]
+> **No AI plan needed.** Echo Actions are scripts that run on your Mac. Install Echo One and all 33 work: no Claude, no ChatGPT, nothing to pay for.
 
 Add your own, one script file each. They use the same format as Raycast script commands, so your Raycast scripts work by voice too. [How to write one ↓](#write-an-echo-action)
 
@@ -163,7 +167,7 @@ Save it in `~/Documents/Echo One Actions/` and say its name. She says the last l
 <details>
 <summary><b>Is it really free?</b></summary>
 <br>
-Yes. No subscription, no trial, no account. If it helps you, you can <a href="https://buymeacoffee.com/echoone">buy me a coffee</a>.
+Yes. No subscription, no trial, no account. If it helps you, you can <a href="https://buy.polar.sh/polar_cl_rEsPgYRfKC2RUQQGtWTkaeGO9tNVLUoQftSPu0BJvoR">chip in any amount</a>.
 <br><br>
 </details>
 
@@ -218,7 +222,7 @@ More in [docs/development.md](docs/development.md). What changed in each version
 
 ## Disclaimer
 
-Echo One is free and comes as is, with no warranty. The Voice Agent acts on your Mac through your own Claude Code or Codex, and AI can get things wrong: you're in charge of what you ask it to do, so check its work and keep backups. Echo One isn't affiliated with Anthropic, OpenAI or Raycast. The full [terms of use](https://echooneapp.vercel.app/terms/).
+Echo One is free and comes as is, with no warranty. The Voice Agent acts on your Mac through your own Claude Code or Codex, and AI can get things wrong: you're in charge of what you ask it to do, so check its work and keep backups. Echo One isn't affiliated with Anthropic, OpenAI or Raycast. The full [terms of use](https://echooneapp.com/terms/).
 
 <br>
 
@@ -236,8 +240,8 @@ Echo One is a fork of [Ghost Pepper](https://github.com/matthartman/ghost-pepper
 
 <a href="https://github.com/hg913488/ECHO_ONE/releases/latest/download/EchoOne.dmg"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Download_for_Mac-f2f5f4?style=for-the-badge&logo=apple&logoColor=101417"><img src="https://img.shields.io/badge/Download_for_Mac-101417?style=for-the-badge&logo=apple&logoColor=white" alt="Download for Mac"></picture></a>
 
-Made by one person. If you like it, [buy me a coffee](https://buymeacoffee.com/echoone), star the repo so more people find it,<br>or share an Echo Action you made in [Discussions](https://github.com/hg913488/ECHO_ONE/discussions).
+Made by one person. If you like it, [chip in any amount](https://buy.polar.sh/polar_cl_rEsPgYRfKC2RUQQGtWTkaeGO9tNVLUoQftSPu0BJvoR), star the repo so more people find it,<br>or share an Echo Action you made in [Discussions](https://github.com/hg913488/ECHO_ONE/discussions).
 
-**[echooneapp.vercel.app](https://echooneapp.vercel.app)**
+**[echooneapp.com](https://echooneapp.com)**
 
 </div>
